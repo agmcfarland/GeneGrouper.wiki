@@ -9,7 +9,12 @@ GeneGrouper's tabular and visual outputs show the user how many groups of unique
 
 [[https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png|alt=octocat]]
 
-![woo](https://github.com/agmcfarland/GeneGrouper/main/docs/overview_figure.png)
+![woo](https://github.com/agmcfarland/GeneGrouper/blob/master/docs/overview_figure.png)
+
+![](https://github.com/agmcfarland/GeneGrouper/blob/master/docs/overview_figure.png)
+
+![](https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png)
+
 
 <img src="https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png" alt="GeneGrouper overview figure" width=1000>
 
