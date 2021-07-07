@@ -7,7 +7,7 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 [Search for pst gene cluster](#Search-for-pst-gene-cluster)
 
-[Search for NDM beta metalo lactamases](#Search-for-NDM-beta-metalo-lactamases)
+[Search for NDM metalo-beta-lactamases](#Search-for-NDM-metalo-beta-lactamases)
 
 
 
@@ -104,7 +104,7 @@ open ./example_search/psts_ecoli/visualizations/*
 Our visualizations show that four groups are created. All taxa except *Pseudomonas aeruginsa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
 
 
-# Search for NDM beta metalo lactamases
+# Search for NDM metalo-beta-lactamases
 
 #### What about genes that are not likely to have conserved gene content surrounding them? Let's search for a horizontally-transferred carbanem-resistant beta-lactamase. 
 
