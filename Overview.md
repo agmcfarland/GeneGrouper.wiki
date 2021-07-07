@@ -18,7 +18,7 @@ GeneGrouper's tabular and visual outputs show the user how many groups of unique
 [wowow](https://github.com/agmcfarland/GeneGrouper/blob/main/docs/overview_figure.png)
 
 
-<img src="https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png" alt="GeneGrouper overview figure" width=1000>
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/overview_figure.png" alt="GeneGrouper overview figure" width=1000>
 
 **Figure 1:** GeneGrouper overview (A-C). Panel D shows GeneGrouper results after searching 1,130 *Salmonella enterica* genomes for regions containing *pduA* homologs. Left panel shows BLAST statistics for each seed gene for each region. Middle panel shows the unique groups identified and their architecture. Right panel shows gene content conservation of each region and the number of regions binned to each group.
 
