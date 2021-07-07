@@ -69,7 +69,7 @@ The inspect group visualization shows how many unique gene architectures are pre
 
 #### Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.
 
-We already have the database built. We just need to re-run GeneGrouper using a new query gene and whatever parameters we want.
+Since we already have the database built, we will simply run a new search with different parameters. Since we are using an *E. coli* sequence, we will lower identity and coverage thresholds to account for more distant homology. We will use an 8,000 bp upstream/downstream distance of the seed gene to account for potential variation in gene content surrounding the gene cluster.
 
 ```
 # start search
@@ -91,7 +91,7 @@ visualize --visual_type main
 open ./example_search/psts_ecoli/visualizations/*
 ```
 
-Our visualizations show that four groups are created. All taxa except *Pseudomonas aeruginsa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
+Our visualizations show that four groups are identfied. All taxa except *Pseudomonas aeruginosa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
 
 
 # Search for NDM metalo-beta-lactamases
