@@ -1,16 +1,6 @@
 In this section we use GeneGrouper to search for three different genes and the gene clusters they represent.
 
 
-[Download data](#Download-data-and-build-database)
-
-[Search for pdu gene cluster](#Search-for-pdu-gene-cluster)
-
-[Search for pst gene cluster](#Search-for-pst-gene-cluster)
-
-[Search for NDM metalo-beta-lactamases](#Search-for-NDM-metalo-beta-lactamases)
-
-
-
 # Download data and build database
 
 #### Change directory to an empty folder and download the following data. Ungzip the .gbff files.
