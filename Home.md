@@ -7,17 +7,6 @@ GeneGrouper searches a set of user-inputted genomes for a user-inputted query ge
 
 GeneGrouper's tabular and visual outputs show the user how many groups of unique regions were found and their architectures **(Fig. 1D middle)** , how many regions are in each group **(Fig 1.D group member counts)** , and how conserved the gene content is in each group **(Fig 1.D dissimilarity)**. Additional data provided by GeneGrouper shows which genomes carry which regions/groups, the gene content within the each region, and how similar the gene content in a region is relative to other regions in that group.
 
-[[https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png|alt=octocat]]
-
-![woo](https://github.com/agmcfarland/GeneGrouper/blob/master/docs/overview_figure.png)
-
-![](https://github.com/agmcfarland/GeneGrouper/blob/master/docs/overview_figure.png)
-
-![](https://github.com/agmcfarland/GeneGrouper/tree/main/docs/overview_figure.png)
-
-[wowow](https://github.com/agmcfarland/GeneGrouper/blob/main/docs/overview_figure.png)
-
-
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/overview_figure.png" alt="GeneGrouper overview figure" width=1000>
 
 **Figure 1:** GeneGrouper overview (A-C). Panel D shows GeneGrouper results after searching 1,130 *Salmonella enterica* genomes for regions containing *pduA* homologs. Left panel shows BLAST statistics for each seed gene for each region. Middle panel shows the unique groups identified and their architecture. Right panel shows gene content conservation of each region and the number of regions binned to each group.
@@ -29,7 +18,7 @@ GeneGrouper's tabular and visual outputs show the user how many groups of unique
 
 We wanted to know whether the catabolic Pdu gene cluster was present in 1,130 *Salmonella enterica* genomes. This gene cluster is made up of 23 genes **(Fig. 2)**. We expected one copy of the intact Pdu gene cluster per genome.
 
-<img src="docs/pdu_gene_cluster.png" alt="Pdu gene cluster figure" width=1000>
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/pdu_gene_cluster.png" alt="Pdu gene cluster figure" width=1000>
 
 **Figure 2.** Pdu gene cluster architecture. *pduA* is highlighted in red.
 <br></br>
