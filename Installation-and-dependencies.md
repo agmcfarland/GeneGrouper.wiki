@@ -1,0 +1,77 @@
+
+# Simple install
+
+```pip install GeneGrouper```
+
+
+# Creating a conda environment with all dependencies
+
+Here are instructions for creating a self-contained conda environment for GeneGrouper with all required dependencies.
+
+```
+conda create -n GeneGrouper_env python=3.9
+source activate GeneGrouper_env
+conda config --add channels defaults
+conda config --add channels bioconda
+conda config --add channels conda-forge
+pip install biopython scipy scikit-learn pandas matplotlib
+conda install -c conda-forge -c bioconda 
+conda install -c bioconda mcl blast
+conda install -c bioconda blast
+```
+
+
+If you do not have R in your path (i.e. the command ```which R ``` does not print a /path/to/R), you can install R using conda:
+
+```
+conda install -c conda-forge r-base
+```
+
+If you already have R installed, or after installing R, install the following packages from the CRAN repository:
+
+(This might take a while if you have a fresh installation of R!)
+
+```
+r
+packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2")
+install.packages(setdiff(packages, rownames(installed.packages()))) 
+q()
+```
+
+Afterwards,
+
+```
+pip install GeneGrouper
+```
+
+# Requirements and dependencies
+
+[Python >= 3.6](https://www.python.org/)
+
+[biopython](https://biopython.org/wiki/Packages)
+
+[scikit-learn](https://scikit-learn.org/stable/)
+
+[pandas](https://pandas.pydata.org/docs/index.html)
+
+[matplotlib](https://matplotlib.org/)
+
+[MMseqs2]( https://github.com/soedinglab/MMseqs2)
+
+[MCL](https://github.com/JohannesBuchner/mcl)
+
+[BLAST]( https://anaconda.org/bioconda/blast)
+
+[R >= 4.0.0 (for visualizations)](https://www.r-project.org/)
+
+[gggenes](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
+
+[reshape](https://cran.r-project.org/web/packages/reshape/index.html)
+
+[ggplot2](https://cran.r-project.org/web/packages/ggplot2/index.html)
+
+[cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
+
+[dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
+
+[groupdata2](https://cran.r-project.org/web/packages/groupdata2/vignettes/introduction_to_groupdata2.html)
