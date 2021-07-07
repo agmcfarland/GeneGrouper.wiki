@@ -5,6 +5,11 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 [Search for pdu gene cluster](#Search-for-pdu-gene-cluster)
 
+[Search for pst gene cluster](#Search-for-pst-gene-cluster)
+
+[Search for NDM beta metalo lactamases](#Search-for-NDM-beta-metalo-lactamases)
+
+
 
 # Download data and build database
 
@@ -54,8 +59,7 @@ GeneGrouper \
 # view visualizations
 open ./example_search/pdua/visualizations/*
 ```
-Hopefully you see two distinct groups: the Pdu gene cluster (g0) and the Eut gene cluster (g1). Note that 11 genomes have the Pdu gene cluster and 4 do not. The four genomes missing a Pdu gene cluster all belong to *Pseudomonas aeruginosa*. The right hand panel of the three-part visualization shows that there is some slight variation in gene content within the members of group 0.
-
+Two distinct groups appear: the Pdu gene cluster (g0) and the Eut gene cluster (g1). Note that 11 genomes have the Pdu gene cluster and 4 do not. The four genomes missing a Pdu gene cluster all belong to *Pseudomonas aeruginosa*. The right hand panel of the three-part visualization shows that there is some slight variation in gene content within the members of group 0.
 
 #### Inspect group 0 to see what kind of variation in gene content exists within the group.
 
@@ -70,6 +74,8 @@ open ./example_search/pdua/visualizations/inspect_group_0_1.png
 ```
 
 The inspect group visualization shows how many unique gene architectures are present in the group, and number of members that have that architecture. As you can see, subgroup 0 has seven members with identical architecture. Interestingly, subgroup 3 is missing the *pocR* regulator. There is instead a transposase insertion! I wonder what effects that may have on regulation of the Pdu gene cluster in this genome?
+
+# Search for pst gene cluster
 
 #### Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.
 
@@ -96,6 +102,9 @@ open ./example_search/psts_ecoli/visualizations/*
 ```
 
 Our visualizations show that four groups are created. All taxa except *Pseudomonas aeruginsa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
+
+
+# Search for NDM beta metalo lactamases
 
 #### What about genes that are not likely to have conserved gene content surrounding them? Let's search for a horizontally-transferred carbanem-resistant beta-lactamase. 
 
