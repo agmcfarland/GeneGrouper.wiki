@@ -6,7 +6,7 @@
 
 # Creating a conda environment with all dependencies
 
-Here are instructions for creating a self-contained conda environment for GeneGrouper with all required dependencies.
+Creating a self-contained conda environment for GeneGrouper with all required dependencies.
 
 ```
 conda create -n GeneGrouper_env python=3.9
