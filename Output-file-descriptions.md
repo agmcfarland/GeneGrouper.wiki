@@ -4,9 +4,9 @@
 
 * Each row shows has the group id, number of members, and the min, mean, max, and std dev for a member's pair-wise dissimilarity to other members in the group, and the identity and coverage of a member's seed gene relative to the query gene.
 
-#### representative_group_member_summary
+#### representative_group_member_summary.csv
 
-* Each row shows the group id and each gene found in the reprsentative group member.
+* Each row shows the group id and each gene found in the representative group member.
 
 #### group_taxa_summary.csv
 
@@ -34,7 +34,7 @@
 
 #### group_region_seqs.faa
 
-* Contains all amino acid translated seqeunces for all genes from all gene regions. The header of each translated gene matches the orf_id from group_regions.csv
+* Contains all amino acid translated sequences for all genes from all gene regions. The header of each translated gene matches the orf_id from group_regions.csv
 
 
 # Visual files
@@ -43,11 +43,11 @@
 
 #### group_summary.png
 
-* Three-part visualization of the group sarch output. Left panel shows the identity (red) and coverage (blue) of each member's seed gene used to find the region relative to the query gene. Middle panel shows the gene architecture for each group's representative member. X's indicate pseudogenes. Numbers above genes are orthology identifiers. Right panel shows the relative gene content dissimilarity (blue) of each member to the representative member in the middle panel, and the mean pair-wise dissimilarity of each member to all other members in the group.
+* Three-part visualization of the group search output. Left panel shows the identity (red) and coverage (blue) of each member's seed gene used to find the region relative to the query gene. Middle panel shows the gene architecture for each group's representative member. X's indicate pseudogenes. Numbers above genes are orthology identifiers. Right panel shows the relative gene content dissimilarity (blue) of each member to the representative member in the middle panel, and the mean pair-wise dissimilarity of each member to all other members in the group.
 
 #### groups_by_taxa.png
 
-* Heatmap showing the percentage of genomes in a taxon with at least one member per group. Asterirks indicates that at least one genome in that taxon has more than one member in that group.
+* Heatmap showing the percentage of genomes in a taxon with at least one member per group. Asterisks indicates that at least one genome in that taxon has more than one member in that group.
 
 #### taxa_searched.png
 
