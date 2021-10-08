@@ -73,3 +73,9 @@ pip install GeneGrouper
 [dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
 
 [groupdata2](https://cran.r-project.org/web/packages/groupdata2/vignettes/introduction_to_groupdata2.html)
+
+[ggtree](https://bioconductor.org/packages/release/bioc/html/ggtree.html)
+
+[ape](https://cran.r-project.org/web/packages/ape/index.html)
+
+[phytools](https://cran.r-project.org/web/packages/phytools/index.html)
