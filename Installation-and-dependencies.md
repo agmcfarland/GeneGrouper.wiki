@@ -15,9 +15,7 @@ conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
 pip install biopython scipy scikit-learn pandas matplotlib
-conda install -c conda-forge -c bioconda 
-conda install -c bioconda mcl blast
-conda install -c bioconda blast
+conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
 
@@ -28,15 +26,15 @@ conda install -c conda-forge r-base
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN repository:
-
 (This might take a while if you have a fresh installation of R!)
 
 ```
 r
-packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2")
+packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "ggtree", "ape", "phytools")
 install.packages(setdiff(packages, rownames(installed.packages()))) 
 q()
 ```
+
 
 Afterwards,
 
