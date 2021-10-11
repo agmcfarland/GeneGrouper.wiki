@@ -54,68 +54,44 @@ pip install GeneGrouper
 
 [Python >= 3.6](https://www.python.org/)
 
-[biopython](https://biopython.org/wiki/Packages)
+[biopython=1.79](https://biopython.org/wiki/Packages)
 
-[scikit-learn](https://scikit-learn.org/stable/)
+[scipy=1.7.1](https://www.scipy.org/install.html#distributions)
 
-[pandas](https://pandas.pydata.org/docs/index.html)
+[scikit-learn=1.0](https://scikit-learn.org/stable/)
 
-[matplotlib](https://matplotlib.org/)
+[pandas=1.3.3](https://pandas.pydata.org/docs/index.html)
 
-[MMseqs2]( https://github.com/soedinglab/MMseqs2)
+[matplotlib=3.4.3](https://matplotlib.org/)
 
-[MCL](https://github.com/JohannesBuchner/mcl)
+[mmseqs2=13.45111]( https://github.com/soedinglab/MMseqs2)
 
-[BLAST]( https://anaconda.org/bioconda/blast)
+[mcl=14.137](https://github.com/JohannesBuchner/mcl)
+
+[blast=2.12.0]( https://anaconda.org/bioconda/blast)
 
 [R >= 4.0.0 (for visualizations)](https://www.r-project.org/)
 
-[gggenes](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
+[gggenes=‘0.4.0’](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
 
-[reshape](https://cran.r-project.org/web/packages/reshape/index.html)
+[reshape=‘0.8.8’](https://cran.r-project.org/web/packages/reshape/index.html)
 
-[ggplot2](https://cran.r-project.org/web/packages/ggplot2/index.html)
+[ggplot2=‘3.3.5’](https://cran.r-project.org/web/packages/ggplot2/index.html)
 
-[cowplot](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
+[cowplot=‘1.0.0’](https://cran.r-project.org/web/packages/cowplot/vignettes/introduction.html)
 
-[dplyr](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
+[dplyr=‘1.0.0’](https://cran.r-project.org/web/packages/dplyr/vignettes/dplyr.html)
 
 [groupdata2](https://cran.r-project.org/web/packages/groupdata2/vignettes/introduction_to_groupdata2.html)
 
-[ggtree](https://bioconductor.org/packages/release/bioc/html/ggtree.html)
+[ggtree=‘2.2.1’](https://bioconductor.org/packages/release/bioc/html/ggtree.html)
 
-[ape](https://cran.r-project.org/web/packages/ape/index.html)
+[ape=‘5.4’](https://cran.r-project.org/web/packages/ape/index.html)
 
-[phytools](https://cran.r-project.org/web/packages/phytools/index.html)
+[phytools=‘0.7.47’](https://cran.r-project.org/web/packages/phytools/index.html)
 
-# R package versions
+[bioconductor>="3.11"](https://www.bioconductor.org/)
 
-> packageVersion("reshape")
-[1] ‘0.8.8’
-
-> packageVersion("reshape")
-[1] ‘0.8.8’
-
-> packageVersion("ggplot2")
-[1] ‘3.3.5’
-
-> packageVersion("cowplot")
-[1] ‘1.0.0’
-
-> packageVersion("dplyr")
-[1] ‘1.0.0’
-
-> packageVersion("gggenes")
-[1] ‘0.4.0’
-
-> packageVersion("groupdata2")
-[1] ‘1.4.1’
-
-> packageVersion("ggtree")
-[1] ‘2.2.1’
-
-> packageVersion("ape")
-[1] ‘5.4’
 
 > packageVersion("phytools")
 [1] ‘0.7.47’
