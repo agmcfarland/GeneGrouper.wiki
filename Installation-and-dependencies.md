@@ -9,8 +9,8 @@
 Creating a self-contained conda environment for GeneGrouper with all required dependencies.
 
 ```
-conda create -n GeneGrouper_env python=3.9
-source activate GeneGrouper_env
+conda create -n GeneGrouper_env2 python=3.9
+source activate GeneGrouper_env2
 conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
@@ -22,19 +22,20 @@ conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 If you do not have R in your path (i.e. the command ```which R ``` does not print a /path/to/R), you can install R using conda:
 
 ```
-conda install -c conda-forge r-base
+conda install r-base=4.1.1
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN repository:
 (This might take a while if you have a fresh installation of R!)
 
+Make sure to select the CRAN mirror closest to your physical location.
+
 ```
-r
+R
 packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "ggtree", "ape", "phytools")
 install.packages(setdiff(packages, rownames(installed.packages()))) 
 q()
 ```
-
 
 Afterwards,
 
