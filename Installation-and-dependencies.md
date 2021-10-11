@@ -33,9 +33,14 @@ If you already have R installed, or after installing R, install the following pa
 Make sure to select the CRAN mirror closest to your physical location.
 
 ```
+# enter R environment
 R
-packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "ggtree", "ape", "phytools")
+# download required packages from CRAN. make sure to specify download location.
+packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite","ape", "phytools", "BiocManager")
 install.packages(setdiff(packages, rownames(installed.packages()))) 
+# download bioconductor packages
+BiocManager::install("ggtree")
+# quit
 q()
 ```
 
