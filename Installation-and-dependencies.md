@@ -1,6 +1,8 @@
 
 # Simple install
 
+Note: The simple install assumes you already have the required dependencies, or will install them as needed.
+
 ```pip install GeneGrouper```
 
 
