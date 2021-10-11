@@ -11,8 +11,8 @@ Note: The simple install assumes you already have the required dependencies, or 
 Creating a self-contained conda environment for GeneGrouper with all required dependencies.
 
 ```
-conda create -n GeneGrouper_env2 python=3.9
-source activate GeneGrouper_env2
+conda create -n GeneGrouper_env python=3.9
+source activate GeneGrouper_env
 conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
