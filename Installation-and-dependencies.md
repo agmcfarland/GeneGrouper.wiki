@@ -52,7 +52,7 @@ pip install GeneGrouper
 
 # Requirements and dependencies
 
-[Python >= 3.6](https://www.python.org/)
+**[Python>=3.6](https://www.python.org/)**
 
 [biopython=1.79](https://biopython.org/wiki/Packages)
 
@@ -70,7 +70,7 @@ pip install GeneGrouper
 
 [blast=2.12.0]( https://anaconda.org/bioconda/blast)
 
-[R >= 4.0.0 (for visualizations)](https://www.r-project.org/)
+**[R>=4.0.0 (for visualizations)](https://www.r-project.org/)**
 
 [gggenes=‘0.4.0’](https://cran.r-project.org/web/packages/gggenes/vignettes/introduction-to-gggenes.html)
 
