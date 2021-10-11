@@ -79,3 +79,35 @@ pip install GeneGrouper
 [ape](https://cran.r-project.org/web/packages/ape/index.html)
 
 [phytools](https://cran.r-project.org/web/packages/phytools/index.html)
+
+# R package versions
+
+> packageVersion("reshape")
+[1] ‘0.8.8’
+
+> packageVersion("reshape")
+[1] ‘0.8.8’
+
+> packageVersion("ggplot2")
+[1] ‘3.3.5’
+
+> packageVersion("cowplot")
+[1] ‘1.0.0’
+
+> packageVersion("dplyr")
+[1] ‘1.0.0’
+
+> packageVersion("gggenes")
+[1] ‘0.4.0’
+
+> packageVersion("groupdata2")
+[1] ‘1.4.1’
+
+> packageVersion("ggtree")
+[1] ‘2.2.1’
+
+> packageVersion("ape")
+[1] ‘5.4’
+
+> packageVersion("phytools")
+[1] ‘0.7.47’
