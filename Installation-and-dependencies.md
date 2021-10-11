@@ -92,6 +92,3 @@ pip install GeneGrouper
 
 [bioconductor>="3.11"](https://www.bioconductor.org/)
 
-
-> packageVersion("phytools")
-[1] ‘0.7.47’
