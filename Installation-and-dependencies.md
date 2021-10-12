@@ -6,7 +6,7 @@ Note: The simple install assumes you already have the required dependencies or w
 ```pip install GeneGrouper```
 
 
-# Creating a conda environment with all dependencies
+# Creating a conda environment with all dependencies and GeneGrouper
 
 Creating a self-contained [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html) for GeneGrouper with all required dependencies.
 
