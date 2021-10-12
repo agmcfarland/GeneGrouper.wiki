@@ -1,7 +1,7 @@
 
 # Simple install
 
-Note: The simple install assumes you already have the required dependencies or will install them as needed.
+Note: The simple install assumes you already have the required dependencies or will install them as needed. [Please review that all dependencies meet the correct version numbers.](https://github.com/agmcfarland/GeneGrouper/wiki/Installation-and-dependencies#requirements-and-dependencies)
 
 ```pip install GeneGrouper```
 
