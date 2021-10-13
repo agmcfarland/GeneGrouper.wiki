@@ -158,8 +158,6 @@ GeneGrouper \
 -n psts_ecoli -d example_search \
 visualize --visual_type main
 
-
-
 # view visualizations
 open ./example_search/psts_ecoli/visualizations/*
 ```
