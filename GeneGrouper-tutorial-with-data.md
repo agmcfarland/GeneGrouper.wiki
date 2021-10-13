@@ -68,6 +68,7 @@ open ./example_search/pdua/visualizations/inspect_group_0_1.png
 
 The inspect group visualization shows how many unique gene architectures are present in the group, and number of members that have that architecture. As you can see, subgroup 0 has seven members with identical architecture. Interestingly, subgroup 3 is missing the *pocR* regulator. There is instead a transposase insertion! I wonder what effects that may have on regulation of the Pdu gene cluster in this genome?
 
+
 # Search for pst gene cluster
 
 **Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.**
@@ -90,8 +91,22 @@ GeneGrouper \
 -n psts_ecoli -d example_search \
 visualize --visual_type main
 
+
+
 # view visualizations
 open ./example_search/psts_ecoli/visualizations/*
 ```
 
 Our visualizations show that four groups are identfied. All taxa except *Pseudomonas aeruginosa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
+
+**View phylogenetic tree of seed genes from each representative group**
+
+```
+GeneGrouper \
+-n pdua -d example_search \
+visualize \
+--visual_type tree \
+--image_format png \
+--tip_label_type group \
+--tip_label_size 4
+```
