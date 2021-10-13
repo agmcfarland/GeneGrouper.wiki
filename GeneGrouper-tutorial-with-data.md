@@ -1,5 +1,7 @@
 In this section we use GeneGrouper to search for three different genes and the gene clusters they represent.
 
+If you need help installing GeneGrouper or its dependencies, please see the [installation help page](https://github.com/agmcfarland/GeneGrouper/wiki/Installation-and-dependencies)
+
 
 # Download data 
 
