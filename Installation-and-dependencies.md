@@ -38,7 +38,7 @@ conda install r-base=4.1.1
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
-(This might take a while if you have a fresh installation of R!)
+(This might take a while if you have a fresh installation of R and ran the previous code segment!)
 
 Make sure to select the CRAN mirror closest to your physical location.
 
