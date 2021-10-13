@@ -35,6 +35,8 @@ If you do not have R in your path (i.e. the command ```which R ``` does not prin
 
 ```
 conda install r-base=4.1.1
+
+conda install -c conda-forge r-essentials
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
@@ -46,7 +48,7 @@ If you already have R installed, or after installing R, install the following pa
 R
 
 # download required packages from CRAN. Make sure to specify download location.
-packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite","ape", "phytools", "BiocManager")
+packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite", "ape", "phytools", "BiocManager")
 
 install.packages(setdiff(packages, rownames(installed.packages()))) 
 ```
