@@ -53,7 +53,7 @@ There will be 15 genomes total composed of four *Salmonella*, three *Klebsiella*
 All done! Now we can build a database of the genomes using GeneGrouper
 
 
-**Build the database of the genomes.** 
+# Build the GeneGrouper database
 
 ```
 GeneGrouper \
