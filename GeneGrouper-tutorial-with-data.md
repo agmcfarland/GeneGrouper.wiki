@@ -3,7 +3,7 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 # Download data 
 
-**Change directory to an empty folder and create the following directory
+**Change directory to an empty folder and create the following directory**
 
 ```
 mkdir gg_tutorial
