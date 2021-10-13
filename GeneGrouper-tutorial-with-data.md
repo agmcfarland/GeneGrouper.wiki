@@ -3,7 +3,7 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 # Download data and build database
 
-** Change directory to an empty folder and download the following data. Ungzip the .gbff files.
+**Change directory to an empty folder and download the following data. Ungzip the .gbff files.
 ```
 mkdir gg_tutorial
 cd ./gg_tutorial
