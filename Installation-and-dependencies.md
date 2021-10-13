@@ -10,7 +10,7 @@ pip install GeneGrouper
 
 # Creating a conda environment with all dependencies and GeneGrouper
 
-These instructions will install all dependencies and GeneGrouper in a single [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). It is the recommended way to install and run GeneGrouper.
+These instructions will install all dependencies and GeneGrouper in a single [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html). **This is the recommended way to install and run GeneGrouper.**
 
 ```
 conda create -n GeneGrouper_env python=3.9
