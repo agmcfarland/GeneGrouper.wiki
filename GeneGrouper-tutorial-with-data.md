@@ -58,6 +58,16 @@ GeneGrouper \
 build_database
 ```
 
+You should have the following directory structure:
+
+├── gg_tutorial
+│   ├── genomes
+│   ├── query_genes
+│   ├── example_search
+│   │   ├── assemblies
+│   │   ├── blast_database
+│   │   ├── genomes.db
+
 # Search for pdu gene cluster
 
 **We will start for the Pdu gene cluster using the *pduA* gene in all the genomes**
@@ -75,6 +85,26 @@ find_regions \
 -i 30 \
 -c 80
 ```
+
+You should have the following directory structure:
+
+├── gg_tutorial
+│   ├── genomes
+│   ├── query_genes
+│   ├── example_search
+│   │   ├── assemblies
+│   │   ├── blast_database
+│   │   ├── genomes.db
+│   │   │   ├── pdua
+│   │   │   │   ├── internal_data
+│   │   │   │   ├── visualizations
+│   │   │   │   ├── group_region_seqs.faa
+│   │   │   │   ├── seed_results.db
+│   │   │   │   ├── group_regions.csv
+│   │   │   │   ├── group_statistics_summmary.csv
+│   │   │   │   ├── group_taxa_summary.csv
+│   │   │   │   ├── representative_group_member_summary.csv
+
 **Visualize the groups that were obtained by the search.**
 
 ```
