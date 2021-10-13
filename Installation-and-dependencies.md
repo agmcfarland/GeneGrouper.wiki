@@ -38,15 +38,14 @@ conda install r-base=4.1.1
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
-(This might take a while if you have a fresh installation of R and ran the previous code segment!)
+(This might take about 10 minutes if you have a fresh installation of R and ran the previous code segment. If you already have R set up, it will only take a minute.)
 
-Make sure to select the CRAN mirror closest to your physical location.
 
 ```
 # enter R environment
 R
 
-# download required packages from CRAN. make sure to specify download location.
+# download required packages from CRAN. Make sure to specify download location.
 packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite","ape", "phytools", "BiocManager")
 
 install.packages(setdiff(packages, rownames(installed.packages()))) 
