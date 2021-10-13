@@ -60,6 +60,7 @@ build_database
 
 You should have the following directory structure:
 
+```
 ├── gg_tutorial
 │   ├── genomes
 │   ├── query_genes
@@ -67,6 +68,7 @@ You should have the following directory structure:
 │   │   ├── assemblies
 │   │   ├── blast_database
 │   │   ├── genomes.db
+```
 
 # Search for pdu gene cluster
 
@@ -88,6 +90,7 @@ find_regions \
 
 You should have the following directory structure:
 
+```
 ├── gg_tutorial
 │   ├── genomes
 │   ├── query_genes
@@ -104,6 +107,7 @@ You should have the following directory structure:
 │   │   │   │   ├── group_statistics_summmary.csv
 │   │   │   │   ├── group_taxa_summary.csv
 │   │   │   │   ├── representative_group_member_summary.csv
+```
 
 **Visualize the groups that were obtained by the search.**
 
