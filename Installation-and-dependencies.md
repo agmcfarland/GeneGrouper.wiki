@@ -49,10 +49,17 @@ BiocManager::install("ggtree")
 q()
 ```
 
-**Note:** If you already have some of the R packages installed, make sure that they meet or exceed the version listed below:
+# After installation
+
+[Try out GeneGrouper using provided example genomes and follow along an example workflow!](https://github.com/agmcfarland/GeneGrouper/wiki/GeneGrouper-tutorial-with-data)
+
+
 
 
 # Requirements and dependencies
+
+**Note:** Make sure package versions meet or exceed the versions listed below:
+
 
 **[Python>=3.6](https://www.python.org/)**
 
