@@ -68,7 +68,7 @@ A 2,000 upstream and 18,000 downstream search region will be used. The blast hit
 ```
 # start search
 GeneGrouper \
--n pdua -d example_search -g genomes -t 8 \
+-n pdua -d example_search -g genomes \
 find_regions \
 -f query_genes/pdua.txt \
 -us 2000 \
@@ -112,7 +112,7 @@ Since we already have the database built, we will simply run a new search with d
 ```
 # start search
 GeneGrouper \
--n psts_ecoli -d example_search -g genomes -t 8 \
+-n psts_ecoli -d example_search -g genomes \
 find_regions \
 -f query_genes/psts_ecoli.txt \
 -us 8000 \
