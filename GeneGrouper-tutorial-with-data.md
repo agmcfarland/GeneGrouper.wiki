@@ -114,7 +114,9 @@ You should have the following directory structure:
 ```
 # make main visualizations
 GeneGrouper \
--n pdua -d example_search visualize --visual_type main
+-n pdua -d example_search \
+visualize \
+--visual_type main
 
 # view visualizations
 open ./example_search/pdua/visualizations/*
@@ -127,7 +129,9 @@ Two distinct groups appear: the Pdu gene cluster (g0) and the Eut gene cluster (
 # inspect group label 0
 GeneGrouper \
 -n pdua -d example_search \
-visualize --visual_type group --group_label 0
+visualize \
+--visual_type group \
+--group_label 0
 
 # view group 0 visualiation
 open ./example_search/pdua/visualizations/inspect_group_0_1.png
@@ -156,7 +160,8 @@ find_regions \
 # make main visualizations
 GeneGrouper \
 -n psts_ecoli -d example_search \
-visualize --visual_type main
+visualize \
+--visual_type main
 
 # view visualizations
 open ./example_search/psts_ecoli/visualizations/*
