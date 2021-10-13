@@ -5,6 +5,9 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 #### Change directory to an empty folder and download the following data. Ungzip the .gbff files.
 ```
+mkdir gg_tutorial
+cd ./gg_tutorial
+
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/genomes
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_genes
 gunzip ./genomes/*.gz
@@ -92,39 +95,3 @@ open ./example_search/psts_ecoli/visualizations/*
 ```
 
 Our visualizations show that four groups are identfied. All taxa except *Pseudomonas aeruginosa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
-
-
-# Search for NDM metalo-beta-lactamases
-
-#### What about genes that are not likely to have conserved gene content surrounding them? Let's search for a horizontally-transferred carbanem-resistant beta-lactamase. 
-
-Horizontally-transferred genes are typically in regions of the genome that have highly variable gene content or linked to large segments of mobile DNA. We will set the minimum size of a group to just two gene regions to account for how dissimilar we expect gene regions to be.
-
-```
-# start search
-GeneGrouper \
--n ndmbla -d example_search -g genomes -t 8 \
-find_regions \
--f query_genes/c_bla.txt \
--us 8000 \
--ds 8000 \
--i 10 \
--c 50 \
---min_group_size 2
-
-# make main visualizions
-GeneGrouper \
--n ndmbla -d example_search \
-visualize --visual_type main
-
-# visualize group -1, which has 9 regions that could not be placed into their own group(s)
-GeneGrouper \
--n ndmbla -d example_search \
-visualize --visual_type group --group_label -1
-
-# View visualizations
-open ./example_search/ndmbla/visualizations/*
-```
-From the outputs, only two distinct groups show up. A third group, g-1, contains all gene regions that could not be placed into their own group. From looking at the gene content of all groups, we can see that there are many mobile elements, such as transposases and type-IV conjugation secretion system genes, as we expected. This supports the evidence that these beta-lactamases we've found are mobile. 
-
-Interestingly, of the two distinct groups, we observe a taxa dependent distribution. The mobile genetic elements these beta-lactamases are associated with may be adapted to transfer between members of the same species.
