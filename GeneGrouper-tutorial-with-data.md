@@ -19,6 +19,8 @@ Afterwards, download the data using either method:
 ```
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/genomes
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_genes
+gunzip ./genomes/*.gz
+
 ```
 
 **Option 2: Download data with [DownGit](https://downgit.github.io/#/home)**
@@ -40,7 +42,7 @@ Afterwards, make sure that the following directory structure is present:
 ```
 
 
-Now unzip all genomes in ./genomes folder
+After the data has been downloaded using either method `gunzip` all genomes in ./genomes folder
 
 ```
 gunzip ./genomes/*.gz
