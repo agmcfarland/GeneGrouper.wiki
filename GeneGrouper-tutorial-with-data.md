@@ -42,7 +42,7 @@ Afterwards, make sure that the following directory structure is present:
 ```
 
 
-After the data has been downloaded using either method `gunzip` all genomes in ./genomes folder
+**After the data has been downloaded using either method `gunzip` all genomes in ./genomes folder**
 
 ```
 gunzip ./genomes/*.gz
