@@ -103,7 +103,7 @@ Our visualizations show that four groups are identfied. All taxa except *Pseudom
 
 ```
 GeneGrouper \
--n pdua -d example_search \
+-n psts_ecoli -d example_search \
 visualize \
 --visual_type tree \
 --image_format png \
