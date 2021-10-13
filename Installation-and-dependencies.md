@@ -30,36 +30,35 @@ pip install biopython scipy scikit-learn pandas matplotlib GeneGrouper
 conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
+**Installing R packages
 
 If you do not have R in your path (i.e. the command ```which R ``` does not print a /path/to/R), you can install R using conda:
 
 ```
-conda install r-base=4.1.1
-
-conda install -c conda-forge r-essentials
+conda install -c conda-forge r-base=4.1.1 r-essentials
 ```
 
 If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
-(This might take about 10 minutes if you have a fresh installation of R and ran the previous code segment. If you already have R set up, it will only take a minute.)
+(This might take a ~6 minutes if you have a fresh installation of R. If you already have R set up, it will depend on how many of these packages you already have installed.)
+
+```
+conda install -c conda-forge r-svglite r-reshape r-ggplot2 r-cowplot r-dplyr r-gggenes r-ape r-phytools r-BiocManager
+```
 
 
 ```
 # enter R environment
 R
 
-# download required packages from CRAN. Make sure to specify download location.
-packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite", "ape", "phytools", "BiocManager")
+# install additional packages
+install.packages('groupdata2',repos='https://cloud.r-project.org/', quiet=TRUE)
 
-install.packages(setdiff(packages, rownames(installed.packages()))) 
-```
-
-```
-# download bioconductor packages
 BiocManager::install("ggtree")
 
 # quit
-q()
+q(save="no")
 ```
+
 
 # After installation
 
