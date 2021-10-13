@@ -30,10 +30,12 @@ Make sure to drag and drop the two folders into gg_tutorial and unzip them.
 
 Afterwards, make sure that the following directory structure is present:
 
+```
 ├── home
 │   ├── gg_tutorial
 │   │   ├── gg_tutorial
 │   │   ├── gg_tutorial
+```
 
 
 Now unzip all genomes in ./genomes folder
