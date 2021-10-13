@@ -10,9 +10,12 @@ pip install GeneGrouper
 
 # Creating a conda environment with all dependencies and GeneGrouper
 
+**This is the recommended way to install and run GeneGrouper.**
+
 These instructions will install all dependencies and GeneGrouper in a single [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html#regular-installation). 
 
-**This is the recommended way to install and run GeneGrouper.**
+
+**Installing Python and bioinformatic dependencies**
 
 ```
 conda create -n GeneGrouper_env python=3.9
@@ -30,7 +33,7 @@ pip install biopython scipy scikit-learn pandas matplotlib GeneGrouper
 conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
-**Installing R packages
+**Installing R packages**
 
 If you do not have R in your path (i.e. the command ```which R ``` does not print a /path/to/R), you can install R using conda:
 
@@ -44,7 +47,6 @@ If you already have R installed, or after installing R, install the following pa
 ```
 conda install -c conda-forge r-svglite r-reshape r-ggplot2 r-cowplot r-dplyr r-gggenes r-ape r-phytools r-BiocManager
 ```
-
 
 ```
 # enter R environment
