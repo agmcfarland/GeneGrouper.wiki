@@ -21,11 +21,11 @@ svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_ge
 
 **Option 2: Download data with [DownGit](https://downgit.github.io/#/home)**
 
-[genomes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/genomes)
+[Download genomes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/genomes)
 
-[query genes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/query_genes)
+[Download query genes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/query_genes)
 
-Make sure to drag and drop the two folders into gg_tutorial
+Make sure to drag and drop the two folders into gg_tutorial and unzip them.
 
 
 Afterwards, make sure that the following directory structure is present:
