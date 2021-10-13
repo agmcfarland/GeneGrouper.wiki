@@ -33,8 +33,8 @@ Afterwards, make sure that the following directory structure is present:
 ```
 ├── home
 │   ├── gg_tutorial
-│   │   ├── gg_tutorial
-│   │   ├── gg_tutorial
+│   │   ├── genomes
+│   │   ├── query_genes
 ```
 
 
