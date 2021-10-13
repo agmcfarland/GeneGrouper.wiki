@@ -109,4 +109,6 @@ visualize \
 --image_format png \
 --tip_label_type group \
 --tip_label_size 4
+
+open ./example_search/psts_ecoli/visualizations/representative_seed_phylogeny.png
 ```
