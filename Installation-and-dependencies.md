@@ -46,6 +46,7 @@ R
 
 # download required packages from CRAN. make sure to specify download location.
 packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite","ape", "phytools", "BiocManager")
+
 install.packages(setdiff(packages, rownames(installed.packages()))) 
 
 # download bioconductor packages
