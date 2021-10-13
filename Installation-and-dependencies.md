@@ -58,7 +58,7 @@ q()
 
 # After installation
 
-[Try out GeneGrouper using provided example genomes and follow along an example workflow!](https://github.com/agmcfarland/GeneGrouper/wiki/GeneGrouper-tutorial-with-data)
+[Try out GeneGrouper by following along an example workflow with some provided data!](https://github.com/agmcfarland/GeneGrouper/wiki/GeneGrouper-tutorial-with-data)
 
 
 
