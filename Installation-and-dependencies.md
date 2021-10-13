@@ -70,7 +70,11 @@ q()
 
 [mcl=14.137](https://github.com/JohannesBuchner/mcl)
 
-[blast=2.12.0]( https://anaconda.org/bioconda/blast)
+[blast=2.10.1]( https://anaconda.org/bioconda/blast)
+
+[fasttree=2.1.10]( https://anaconda.org/bioconda/fasttree)
+
+[mafft=7.487]( https://anaconda.org/bioconda/mafft)
 
 **[R>=4.0.0 (for visualizations)](https://www.r-project.org/)**
 
