@@ -3,7 +3,9 @@
 
 Note: The simple install assumes you already have the required dependencies or will install them as needed. [Please review that all dependencies meet the correct version numbers.](https://github.com/agmcfarland/GeneGrouper/wiki/Installation-and-dependencies#requirements-and-dependencies)
 
-```pip install GeneGrouper```
+```
+pip install GeneGrouper
+```
 
 
 # Creating a conda environment with all dependencies and GeneGrouper
@@ -16,7 +18,7 @@ source activate GeneGrouper_env
 conda config --add channels defaults
 conda config --add channels bioconda
 conda config --add channels conda-forge
-pip install biopython scipy scikit-learn pandas matplotlib
+pip install biopython scipy scikit-learn pandas matplotlib GeneGrouper
 conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
@@ -27,7 +29,7 @@ If you do not have R in your path (i.e. the command ```which R ``` does not prin
 conda install r-base=4.1.1
 ```
 
-If you already have R installed, or after installing R, install the following packages from the CRAN repository:
+If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
 (This might take a while if you have a fresh installation of R!)
 
 Make sure to select the CRAN mirror closest to your physical location.
@@ -35,20 +37,20 @@ Make sure to select the CRAN mirror closest to your physical location.
 ```
 # enter R environment
 R
+
 # download required packages from CRAN. make sure to specify download location.
 packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite","ape", "phytools", "BiocManager")
 install.packages(setdiff(packages, rownames(installed.packages()))) 
+
 # download bioconductor packages
 BiocManager::install("ggtree")
+
 # quit
 q()
 ```
 
-Afterwards,
+**Note:** If you already have some of the R packages installed, make sure that they meet or exceed the version listed below:
 
-```
-pip install GeneGrouper
-```
 
 # Requirements and dependencies
 
