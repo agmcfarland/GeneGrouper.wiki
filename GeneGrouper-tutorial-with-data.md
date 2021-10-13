@@ -5,7 +5,7 @@ If you need help installing GeneGrouper or its dependencies, please see the [ins
 
 # Download data 
 
-**Change directory to an empty folder and create the following directory**
+**Create the `gg_tutorial` directory and `cd` into it.**
 
 ```
 mkdir gg_tutorial
@@ -14,13 +14,11 @@ cd ./gg_tutorial
 
 Afterwards, download the data using either method:
 
-**Option 1: Download data with svn**
+**Option 1: Download data with `svn`**
 
 ```
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/genomes
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_genes
-gunzip ./genomes/*.gz
-
 ```
 
 **Option 2: Download data with [DownGit](https://downgit.github.io/#/home)**
