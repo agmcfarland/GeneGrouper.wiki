@@ -32,8 +32,8 @@ Afterwards, make sure that the following directory structure is present:
 
 ├── home
 │   ├── gg_tutorial
-│   │   ├── genomes
-│   │   ├── query_genes
+│   │   ├── gg_tutorial
+│   │   ├── gg_tutorial
 
 
 Now unzip all genomes in ./genomes folder
