@@ -17,7 +17,7 @@ gunzip ./genomes/*.gz
 
 There will be 15 genomes total composed of four *Salmonella*, three *Klebsiella*, four *Citrobacter*, and four *Pseudomonas* genomes.
 
-#### Now build the database of the genomes. 
+##### Now build the database of the genomes. 
 
 ```
 GeneGrouper \
