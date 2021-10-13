@@ -14,11 +14,17 @@ These instructions will install all dependencies and GeneGrouper in a single [co
 
 ```
 conda create -n GeneGrouper_env python=3.9
+
 source activate GeneGrouper_env
+
 conda config --add channels defaults
+
 conda config --add channels bioconda
+
 conda config --add channels conda-forge
+
 pip install biopython scipy scikit-learn pandas matplotlib GeneGrouper
+
 conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
