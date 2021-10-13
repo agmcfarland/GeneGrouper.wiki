@@ -3,7 +3,7 @@ In this section we use GeneGrouper to search for three different genes and the g
 
 # Download data and build database
 
-**Change directory to an empty folder and download the following data. Ungzip the .gbff files.
+**Change directory to an empty folder and download the following data. Ungzip the .gbff files.**
 ```
 mkdir gg_tutorial
 cd ./gg_tutorial
@@ -17,7 +17,7 @@ gunzip ./genomes/*.gz
 
 There will be 15 genomes total composed of four *Salmonella*, three *Klebsiella*, four *Citrobacter*, and four *Pseudomonas* genomes.
 
-*** Now build the database of the genomes. 
+**Now build the database of the genomes.** 
 
 ```
 GeneGrouper \
@@ -27,7 +27,7 @@ build_database
 
 # Search for pdu gene cluster
 
-*** We will start for the Pdu gene cluster using the *pduA* gene in all the genomes 
+**We will start for the Pdu gene cluster using the *pduA* gene in all the genomes**
 
 A 2,000 upstream and 18,000 downstream search region will be used. The blast hit threshold will be set to 30% identity and 80% coverage relative to our *pduA* query gene.
 
@@ -42,7 +42,7 @@ find_regions \
 -i 30 \
 -c 80
 ```
-*** Visualize the groups that were obtained by the search.
+**Visualize the groups that were obtained by the search.**
 
 ```
 # make main visualizations
@@ -54,7 +54,7 @@ open ./example_search/pdua/visualizations/*
 ```
 Two distinct groups appear: the Pdu gene cluster (g0) and the Eut gene cluster (g1). Note that 11 genomes have the Pdu gene cluster and 4 do not. The four genomes missing a Pdu gene cluster all belong to *Pseudomonas aeruginosa*. The right hand panel of the three-part visualization shows that there is some slight variation in gene content within the members of group 0.
 
-*** Inspect group 0 to see what kind of variation in gene content exists within the group.
+**Inspect group 0 to see what kind of variation in gene content exists within the group.**
 
 ```
 # inspect group label 0
@@ -70,7 +70,7 @@ The inspect group visualization shows how many unique gene architectures are pre
 
 # Search for pst gene cluster
 
-*** Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.
+**Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.**
 
 Since we already have the database built, we will simply run a new search with different parameters. Since we are using an *E. coli* sequence, we will lower identity and coverage thresholds to account for more distant homology. We will use an 8,000 bp upstream/downstream distance of the seed gene to account for potential variation in gene content surrounding the gene cluster.
 
