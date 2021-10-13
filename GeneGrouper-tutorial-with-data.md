@@ -1,23 +1,52 @@
 In this section we use GeneGrouper to search for three different genes and the gene clusters they represent.
 
 
-# Download data and build database
+# Download data 
 
-**Change directory to an empty folder and download the following data. Ungzip the .gbff files.**
+**Change directory to an empty folder and create the following directory
+
 ```
 mkdir gg_tutorial
 cd ./gg_tutorial
+```
 
+Afterwards, download the data using either method:
+
+**Option 1: Download data with svn**
+
+```
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/genomes
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_genes
+```
+
+**Option 2: Download data with [DownGit](https://downgit.github.io/#/home)**
+
+[genomes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/genomes)
+
+[query genes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/query_genes)
+
+Make sure to drag and drop the two folders into gg_tutorial
+
+
+Afterwards, make sure that the following directory structure is present:
+
+├── home
+│   ├── gg_tutorial
+│   │   ├── genomes
+│   │   ├── query_genes
+
+
+Now unzip all genomes in ./genomes folder
+
+```
 gunzip ./genomes/*.gz
 ```
 
-**Note: if svn doesn't work, just manually download the two folders and place them in your empty folder**
-
 There will be 15 genomes total composed of four *Salmonella*, three *Klebsiella*, four *Citrobacter*, and four *Pseudomonas* genomes.
 
-**Now build the database of the genomes.** 
+All done! Now we can build a database of the genomes using GeneGrouper
+
+**Build the database of the genomes.** 
 
 ```
 GeneGrouper \
