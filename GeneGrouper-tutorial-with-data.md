@@ -33,10 +33,9 @@ Make sure to drag and drop the two folders into gg_tutorial and unzip them.
 Afterwards, make sure that the following directory structure is present:
 
 ```
-├── home
-│   ├── gg_tutorial
-│   │   ├── genomes
-│   │   ├── query_genes
+├── gg_tutorial
+│   ├── genomes
+│   ├── query_genes
 ```
 
 
