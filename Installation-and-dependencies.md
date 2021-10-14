@@ -14,6 +14,8 @@ pip install GeneGrouper
 
 These instructions will install all dependencies and GeneGrouper in a single [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html#regular-installation). 
 
+[Why use a conda environment?](https://conda.io/projects/conda/en/latest/user-guide/concepts/environments.html#:~:text=A%20conda%20environment%20is%20a,NumPy%201.6%20for%20legacy%20testing.)
+
 
 **Installing Python and bioinformatic dependencies for grouping**
 
