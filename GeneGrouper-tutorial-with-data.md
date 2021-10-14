@@ -58,7 +58,7 @@ GeneGrouper \
 build_database
 ```
 
-You should have the following directory structure:
+You should have now have the following directory structure:
 
 ```
 ├── gg_tutorial
@@ -88,7 +88,7 @@ find_regions \
 -c 80
 ```
 
-You should have the following directory structure:
+You should now have the following directory structure:
 
 ```
 ├── gg_tutorial
