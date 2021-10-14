@@ -63,7 +63,6 @@ packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2",
 install.packages(setdiff(packages, rownames(installed.packages())),repos='https://cloud.r-project.org/', quiet=TRUE) 
 
 BiocManager::install("ggtree")
-
 ```
 
 # After installation
