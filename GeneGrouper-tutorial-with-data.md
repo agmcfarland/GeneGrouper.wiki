@@ -98,15 +98,15 @@ You should have the following directory structure:
 │   │   ├── assemblies
 │   │   ├── blast_database
 │   │   ├── genomes.db
-│   │   │   ├── pdua
-│   │   │   │   ├── internal_data
-│   │   │   │   ├── visualizations
-│   │   │   │   ├── group_region_seqs.faa
-│   │   │   │   ├── seed_results.db
-│   │   │   │   ├── group_regions.csv
-│   │   │   │   ├── group_statistics_summmary.csv
-│   │   │   │   ├── group_taxa_summary.csv
-│   │   │   │   ├── representative_group_member_summary.csv
+│   │   ├── pdua
+│   │   │   ├── internal_data
+│   │   │   ├── visualizations
+│   │   │   ├── group_region_seqs.faa
+│   │   │   ├── seed_results.db
+│   │   │   ├── group_regions.csv
+│   │   │   ├── group_statistics_summmary.csv
+│   │   │   ├── group_taxa_summary.csv
+│   │   │   ├── representative_group_member_summary.csv
 ```
 
 **Visualize the groups that were obtained by the search.**
