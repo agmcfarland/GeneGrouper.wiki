@@ -15,7 +15,7 @@ pip install GeneGrouper
 These instructions will install all dependencies and GeneGrouper in a single [conda environment](https://conda.io/projects/conda/en/latest/user-guide/install/index.html#regular-installation). 
 
 
-**Installing Python and bioinformatic dependencies**
+**Installing Python and bioinformatic dependencies for grouping**
 
 ```
 conda create -n GeneGrouper_env python=3.9
@@ -33,40 +33,40 @@ pip install biopython scipy scikit-learn pandas matplotlib GeneGrouper
 conda install -c bioconda mcl blast mmseqs2 fasttree mafft
 ```
 
-**Installing R packages**
-
-If you do not have R in your path (i.e. the command ```which R ``` does not print a /path/to/R), you can install R using conda:
+**Installing R and required packages for visualizations**
 
 ```
-conda install -c conda-forge r-base=4.1.1 r-essentials
-```
+conda install -c conda-forge r-base=4.1.1 r-svglite r-reshape r-ggplot2 r-cowplot r-dplyr r-gggenes r-ape r-phytools r-BiocManager r-codetools
 
-If you already have R installed, or after installing R, install the following packages from the CRAN and Bioconductor repositories:
-(This might take a ~6 minutes if you have a fresh installation of R. If you already have R set up, it will depend on how many of these packages you already have installed.)
-
-```
-conda install -c conda-forge r-svglite r-reshape r-ggplot2 r-cowplot r-dplyr r-gggenes r-ape r-phytools r-BiocManager
-```
-
-```
 # enter R environment
 R
 
-# install additional packages
+# install additional packages from CRAN
 install.packages('groupdata2',repos='https://cloud.r-project.org/', quiet=TRUE)
 
+# install additional packages from 
 BiocManager::install("ggtree")
 
 # quit
 q(save="no")
 ```
 
+# Installing R packages separately
+
+If you'd prefer to use your own R installation make sure to install the following packages:
+
+```
+packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite", "BiocManager", "ape", "phytools")
+
+install.packages(setdiff(packages, rownames(installed.packages())),repos='https://cloud.r-project.org/', quiet=TRUE) 
+
+BiocManager::install("ggtree")
+
+```
 
 # After installation
 
 [Try out GeneGrouper by following along an example workflow with some provided data!](https://github.com/agmcfarland/GeneGrouper/wiki/GeneGrouper-tutorial-with-data)
-
-
 
 
 # Requirements and dependencies
