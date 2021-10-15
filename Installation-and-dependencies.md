@@ -22,7 +22,7 @@ These instructions will install all dependencies and GeneGrouper in a single [co
 ```
 conda create -n GeneGrouper_env python=3.9
 
-source activate GeneGrouper_env
+source activate GeneGrouper_env #or try: conda activate GeneGrouper_env
 
 conda config --add channels defaults
 
