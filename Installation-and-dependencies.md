@@ -69,6 +69,10 @@ BiocManager::install("ggtree")
 
 [Try out GeneGrouper by following along an example workflow with some provided data!](https://github.com/agmcfarland/GeneGrouper/wiki/GeneGrouper-tutorial-with-data)
 
+[Download genomes to get started](https://github.com/agmcfarland/GeneGrouper/wiki/Frequently-Asked-Questions#1-where-can-i-download-genbank-format-refseq-genomes-with-file-extension-gbff)
+
+[Check out basic usage workflows](https://github.com/agmcfarland/GeneGrouper#basic-usage)
+
 
 # Requirements and dependencies
 
