@@ -21,7 +21,7 @@ svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/genomes
 svn checkout https://github.com/agmcfarland/GeneGrouper/trunk/test_data/query_genes
 ```
 
-**Option 2: Download data with [DownGit](https://downgit.github.io/#/home)**
+**Option 2: Download data with [DownGit](https://downgit.github.io/#/home) by clicking the two links below**
 
 [Download genomes](https://downgit.github.io/#/home?url=https://github.com/agmcfarland/GeneGrouper/tree/main/test_data/genomes)
 
