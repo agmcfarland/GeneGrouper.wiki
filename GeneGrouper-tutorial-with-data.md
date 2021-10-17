@@ -12,7 +12,7 @@ mkdir gg_tutorial
 cd ./gg_tutorial
 ```
 
-Afterwards, download the data using either method:
+Afterwards, download the data using either **option 1** or **option 2**:
 
 **Option 1: Download data with `svn`**
 
