@@ -19,7 +19,7 @@ Let's try them by downloading all *Clostridium* genomes with complete- or chromo
 
 **Option 2** is to use [ncbi-refseq-download](https://github.com/kblin/ncbi-genome-download])
 
-Use ```pip install ncbi-refseq-download``` to download the package.
+Use ```pip install ncbi-genome-download``` to download the package.
 
 * In the command line copy the following code:
 
