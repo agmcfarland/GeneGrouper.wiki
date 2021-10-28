@@ -55,7 +55,7 @@ q(save="no")
 
 # Installing R packages separately
 
-If you'd prefer to use your own R installation make sure to install the following packages:
+If you'd prefer to use your own R installation make sure to install the following packages. And make sure your R version is 4.0 or greater!
 
 ```
 packages <- c("reshape", "ggplot2", "cowplot", "dplyr", "gggenes", "groupdata2", "svglite", "BiocManager", "ape", "phytools")
