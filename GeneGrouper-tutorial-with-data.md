@@ -121,6 +121,8 @@ visualize \
 ```
 This command produces three different visualizations.
 
+---
+
 **group_summary_1.png**
 
 This visual the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
@@ -129,6 +131,8 @@ We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clust
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
+---
+
 **taxa_searched.png**
 
 This graph displays the number of genomes that were searched in each taxa and how many of them had at least one gene cluster in any group.
@@ -136,6 +140,8 @@ This graph displays the number of genomes that were searched in each taxa and ho
 In our search, all genomes had at least one gene cluster in a group. This is expected as efflux pumps similar to MexAB-OprM are found in all Gram-negative bacteria.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched.png" alt="group_summary_1" width=1000>
+
+---
 
 **groups_by_taxa_1.png**
 
