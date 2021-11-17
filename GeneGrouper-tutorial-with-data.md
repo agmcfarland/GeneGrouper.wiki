@@ -139,7 +139,7 @@ This graph displays the number of genomes that were searched in each taxa and ho
 
 In our search, all genomes had at least one gene cluster in a group. This is expected as efflux pumps similar to MexAB-OprM are found in all Gram-negative bacteria.
 
-<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched.png" alt="group_summary_1" width=1000>
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched.png" alt="group_summary_1" width=900>
 
 ---
 
