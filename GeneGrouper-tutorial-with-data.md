@@ -119,7 +119,7 @@ GeneGrouper \
 visualize \
 --visual_type main
 ```
-<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.eps" alt="group_summary_1" width=1000>
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
 
 
