@@ -125,7 +125,7 @@ This command produces three different visualizations.
 
 **group_summary_1.png**
 
-This visual the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
+This visual shows the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
 
 We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clusters, all that are 0 dissimilar to each other. In other words, every gene cluster in this group has identical gene content.
 
@@ -150,6 +150,33 @@ This heatmap shows the percentage of genomes in each taxa that had a gene cluste
 We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1, which contains all MexAB-OprM, are found exclusively in *Pseudomonas* genomes, as we expected.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/groups_by_taxa_1.png" alt="group_summary_1" width=1000>
+
+---
+
+We next want to know how phylogenetically similar the seed genes for each group are. We do use the following code:
+
+```
+GeneGrouper \
+-n mexb -d example_search \
+visualize \
+--visual_type tree \
+--image_format svg \
+--tip_label_type group \
+--tip_label_size 4
+```
+
+This produces the following visualization:
+
+**representative_seed_phylogeny.png**
+
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/representative_seed_phylogeny.png" alt="group_summary_1" width=1000>
+
+---
+
+Let's say we want to inspect group -1 (g-1) more closely. Group -1 is special because it contains all gene clusters that could not be grouped into their specific groups. We can look at all the different gene cluster types found and how many of each there are.
+
+
+
 
 
 
