@@ -45,7 +45,7 @@ Afterwards, make sure that the following directory structure is present:
 gunzip ./genomes/*.gz
 ```
 
-There will be 15 genomes total composed of four *Salmonella*, three *Klebsiella*, four *Citrobacter*, and four *Pseudomonas* genomes.
+There will be 15 genomes total composed of four *Salmonella enterica*, three *Klebsiella pneumoniae*, four *Citrobacter* spp., and four *Pseudomonas aeruginosa* genomes.
 
 All done! Now we can build a database of the genomes using GeneGrouper
 
@@ -69,22 +69,24 @@ You should have now have the following directory structure:
 │   │   ├── blast_database
 │   │   ├── genomes.db
 ```
+# Search for the MexAB-OprM gene cluster
 
-# Search for pdu gene cluster
+**We will search for the MexAB-OprM gene cluster in all of our genomes**
 
-**We will start for the Pdu gene cluster using the *pduA* gene in all the genomes**
+The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
-A 2,000 upstream and 18,000 downstream search region will be used. The blast hit threshold will be set to 30% identity and 80% coverage relative to our *pduA* query gene.
+It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. All genomes also carry an average of ten similar efflux pumps that we must differentiate from.
+
+Our search will use **mexB** as the query gene and find all genes that have at minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of the seed gene will be extracted and used for grouping. 
 
 ```
-# start search
 GeneGrouper \
--n pdua -d example_search -g genomes \
+-n mexb -d example_search -g genomes \
 find_regions \
--f query_genes/pdua.txt \
--us 2000 \
--ds 18000 \
--i 30 \
+-f query_genes/mexb.txt \
+-us 5000 \
+-ds 5000 \
+-i 20 \
 -c 80
 ```
 
@@ -109,76 +111,20 @@ You should now have the following directory structure:
 │   │   │   ├── representative_group_member_summary.csv
 ```
 
-**Visualize the groups that were obtained by the search.**
+We will now visualize the groups that have been built
 
 ```
-# make main visualizations
 GeneGrouper \
--n pdua -d example_search \
+-n ./mexb -d ./example_search \
 visualize \
 --visual_type main
-
-# view visualizations
-open ./example_search/pdua/visualizations/*
 ```
-Two distinct groups appear: the Pdu gene cluster (g0) and the Eut gene cluster (g1). Note that 11 genomes have the Pdu gene cluster and 4 do not. The four genomes missing a Pdu gene cluster all belong to *Pseudomonas aeruginosa*. The right hand panel of the three-part visualization shows that there is some slight variation in gene content within the members of group 0.
-
-**Inspect group 0 to see what kind of variation in gene content exists within the group.**
-
-```
-# inspect group label 0
-GeneGrouper \
--n pdua -d example_search \
-visualize \
---visual_type group \
---group_label 0
-
-# view group 0 visualiation
-open ./example_search/pdua/visualizations/inspect_group_0_1.png
-```
-
-The inspect group visualization shows how many unique gene architectures are present in the group, and number of members that have that architecture. As you can see, subgroup 0 has seven members with identical architecture. Interestingly, subgroup 3 is missing the *pocR* regulator. There is instead a transposase insertion! I wonder what effects that may have on regulation of the Pdu gene cluster in this genome?
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.eps" alt="group_summary_1" width=1000>
 
 
-# Search for pst gene cluster
 
-**Now we'll explore how the five-gene Pst gene cluster, which is involved in phosphate transport, is distributed in our genomes.**
 
-Since we already have the database built, we will simply run a new search with different parameters. Since we are using an *E. coli* sequence, we will lower identity and coverage thresholds to account for more distant homology. We will use an 8,000 bp upstream/downstream distance of the seed gene to account for potential variation in gene content surrounding the gene cluster.
 
-```
-# start search
-GeneGrouper \
--n psts_ecoli -d example_search -g genomes \
-find_regions \
--f query_genes/psts_ecoli.txt \
--us 8000 \
--ds 8000 \
--i 10 \
--c 50 
 
-# make main visualizations
-GeneGrouper \
--n psts_ecoli -d example_search \
-visualize \
---visual_type main
 
-# view visualizations
-open ./example_search/psts_ecoli/visualizations/*
-```
 
-Our visualizations show that four groups are identfied. All taxa except *Pseudomonas aeruginosa* have *pstSCAB/phoU*. However, genes surrounding the Pst gene cluster differ by taxa. This demonstrates the selective effect of maintaining an intact Pst gene cluster, while also demonstrating the phylogenetic influence of surrounding gene content.
-
-**View phylogenetic tree of seed genes from each representative group**
-
-```
-GeneGrouper \
--n psts_ecoli -d example_search \
-visualize \
---visual_type tree \
---image_format png \
---tip_label_type group \
---tip_label_size 4
-
-open ./example_search/psts_ecoli/visualizations/representative_seed_phylogeny.png
-```
