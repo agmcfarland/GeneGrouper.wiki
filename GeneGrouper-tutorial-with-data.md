@@ -170,6 +170,8 @@ This command produces three visualizations, all stored in the `visualizations` f
 
 <br/><br/>
 
+---
+
 
 ## Inspect a group more closely
 
