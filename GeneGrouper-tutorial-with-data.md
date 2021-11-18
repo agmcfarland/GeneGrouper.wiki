@@ -37,7 +37,9 @@ Afterwards, make sure that the following directory structure is present:
 │   ├── genomes
 │   ├── query_genes
 ```
+  \
 
+  \
 
 **After the data has been downloaded using either method, `gunzip` all genomes in ./genomes folder**
 
