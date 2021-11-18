@@ -48,6 +48,8 @@ There will be 15 genomes total composed of four *Salmonella enterica*, three *Kl
 
 All done! Now we can build a database of the genomes using GeneGrouper
 
+# Step-by-step tutorial
+
 ## Build the GeneGrouper database
 
 **Run the following code:**
@@ -238,7 +240,7 @@ This produces the following visualization
 
 ---
 
-# Putting it all together
+# All-at-once tutorial
 
 ```
 # Create the database (only needs to be one once per set of genomes)
