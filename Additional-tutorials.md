@@ -101,6 +101,7 @@ You should now have the following directory structure:
 │   │   ├── pdua
 │   │   │   ├── internal_data
 │   │   │   ├── visualizations
+│   │   │   ├── subgroups
 │   │   │   ├── group_region_seqs.faa
 │   │   │   ├── seed_results.db
 │   │   │   ├── group_regions.csv
