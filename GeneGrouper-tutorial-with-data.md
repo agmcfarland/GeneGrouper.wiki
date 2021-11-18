@@ -122,7 +122,7 @@ Each of these `.csv` files contains important grouping information that can be e
 
 However, we can use GeneGrouper's many visualizations to first get an overview of groups, what gene clusters they contain, and in which taxa they are found.
 
-## Visualize grouping results
+## Visualize main grouping results
 
 **Run the following code**
 
@@ -164,15 +164,46 @@ This command produces three visualizations, all stored in the `visualizations` f
 
 * This heatmap shows the percentage of genomes in each taxa that had a gene cluster in a group. An asterisks indicates if a genome had more than one gene cluster in a group. This does not affect the percentage displayed.
 
-* We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1, which contains all MexAB-OprM, are found exclusively in *Pseudomonas* genomes, as we expected.
+* We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1 (g1), contains all MexAB-OprM and are found exclusively in *Pseudomonas* genomes, as we expected.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/groups_by_taxa_1.png" alt="group_summary_1" width=1000>
 
 <br/><br/>
 
+
+## Inspect a group more closely
+
+Sometimes a group warrants further inspection. Let's take a closer look at group -1 (g-1). Group -1 is special because it contains all gene clusters that could not be placed into their own unique groups. 
+
+**Run the following code**
+
+```
+GeneGrouper \
+-n ./mexb -d ./example_search \
+visualize \
+--visual_type group \
+ --group_label -1 
+```
+
+Each time a different group is inspected, two additional `.csv` files for that group are made and placed into the folder `subgroups`. The visualization is saved to the `visualizations` folder.
+
+**inspect_group_g-1.png**
+
+* The visualization shows gene clusters as subgroups. Subgroups contain all gene clusters that have identical gene content. The number of times that subgroup occurs is displayed on the left. The dissimilarity of gene content relative to subgroup 0 (s0) is present on the right.
+
+* We can see that some subgroups occur more than once.
+
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/inspect_group_g-1.png" alt="group_summary_1" width=1000>
+
+<br/><br/>
+
 ---
 
-We next want to know how phylogenetically similar the seed genes for each group are. We do use the following code:
+## Visualize phylogenetic relationships
+
+We can see how phylogenetically similar the seed genes from each group are to each other.
+
+**Run the following code**
 
 ```
 GeneGrouper \
@@ -184,16 +215,24 @@ visualize \
 --tip_label_size 4
 ```
 
-This produces the following visualization:
+This produces the following visualization
 
 **representative_seed_phylogeny.png**
 
+* The phylogenetic relationships of each seed gene in each group are now visible.
+
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/representative_seed_phylogeny.png" alt="group_summary_1" width=1000>
+
+<br/><br/>
 
 ---
 
-Let's say we want to inspect group -1 (g-1) more closely. Group -1 is special because it contains all gene clusters that could not be grouped into their specific groups. We can look at all the different gene cluster types found and how many of each there are.
 
+# What next?
+
+GeneGrouper produces a lot of data for each search. You can try to further inspect additional groups by changing the `--group_label` parameter. You can also re-run the search but specify a `--min_group_size`. For example, a `--min_group_size 2` will make groups with at least two gene clusters.
+
+You can also inspect the `.csv` files for a run to see how you could further parse the data for your own work! [See an explanation of output files](https://github.com/agmcfarland/GeneGrouper/wiki/Output-file-descriptions)
 
 
 
