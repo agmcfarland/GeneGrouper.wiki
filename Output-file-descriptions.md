@@ -43,7 +43,7 @@
 
 #### 1. group_summary.png
 
-* Three-part visualization of the group search output. Left panel shows the identity (red) and coverage (blue) of each member's seed gene used to find the region relative to the query gene. Middle panel shows the gene architecture for each group's representative member. X's indicate pseudogenes. Numbers above genes are orthology identifiers. Right panel shows the relative gene content dissimilarity (blue) of each member to the representative member in the middle panel, and the mean pair-wise dissimilarity of each member to all other members in the group.
+* Three-part visualization of the group search output. This visual shows the number of unique groups found (middle), how many gene clusters are in a group (far right), and how similar gene clusters in a group are to each other (right), and how similar the seed gene of each gene cluster is to the query gene (left). 
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
