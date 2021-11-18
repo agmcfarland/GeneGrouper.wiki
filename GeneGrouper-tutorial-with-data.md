@@ -84,7 +84,7 @@ It is expected that only *Pseudomonas aeruginosa* genomes carry the MexAB-OprM g
 
 Our search will use **mexB** as the query gene and find all matching genes with a minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of each seed gene will be extracted and used for grouping. 
 
-**Run the following code to search**
+**Run the following code:**
 
 ```
 GeneGrouper \
