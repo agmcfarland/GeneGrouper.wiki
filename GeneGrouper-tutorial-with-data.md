@@ -52,6 +52,8 @@ All done! Now we can build a database of the genomes using GeneGrouper
 
 ## Build the GeneGrouper database
 
+The database only needs to be built once for all the genomes. Afterwards, it can be searched as many times as you want.
+
 **Run the following code:**
 
 ```
