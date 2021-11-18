@@ -234,6 +234,8 @@ GeneGrouper produces a lot of data for each search. You can try to further inspe
 
 You can also inspect the `.csv` files for a run to see how you could further parse the data for your own work! [See an explanation of output files](https://github.com/agmcfarland/GeneGrouper/wiki/Output-file-descriptions)
 
+Additional questions? [View the FAQ](https://github.com/agmcfarland/GeneGrouper/wiki/Frequently-Asked-Questions)
+
 
 
 
