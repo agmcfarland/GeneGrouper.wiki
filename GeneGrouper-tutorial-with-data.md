@@ -1,4 +1,4 @@
-In this section we use GeneGrouper to search for the MexAB-OprM gene cluster in 15 genomes drawn from six taxa.
+In this section we use GeneGrouper to search for the MexAB-OprM gene cluster in 15 genomes drawn from six taxa and then visualize the results.
 
 If you need help installing GeneGrouper or its dependencies, please see the [installation help page](https://github.com/agmcfarland/GeneGrouper/wiki/Installation-and-dependencies)
 
