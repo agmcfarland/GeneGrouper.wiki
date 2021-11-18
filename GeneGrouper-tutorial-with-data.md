@@ -52,6 +52,8 @@ All done! Now we can build a database of the genomes using GeneGrouper
 
 ## Build the GeneGrouper database
 
+**Run the following code:**
+
 ```
 GeneGrouper \
 -g genomes -d example_search \
@@ -69,8 +71,9 @@ You should have now have the following directory structure:
 │   │   ├── blast_database
 │   │   ├── genomes.db
 ```
+  
 
-<br />
+  
 
 ## Search for the MexAB-OprM gene cluster
 
