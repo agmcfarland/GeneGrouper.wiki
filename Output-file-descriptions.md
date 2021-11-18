@@ -30,6 +30,16 @@
 
 * The start, end, and strand orientation of the gene.
 
+#### 5. subgroup_key_g<>.csv
+
+** Each time the group inspection visualization is used, a key file containing the subgroup and all gene clusters that are a member of that subgroup, is saved in the `subgroups` folder.
+
+#### 6. subgroup_regions_g<>.csv
+
+** Each time the group inspection visualization is used, a file similar to group_regions.csv is saved in the `subgroups` folder.
+
+* Contains the same information but only for each representative of each subgroup.
+
 # Sequence files
 
 #### 1. group_region_seqs.faa
