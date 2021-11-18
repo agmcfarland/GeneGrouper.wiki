@@ -70,7 +70,7 @@ You should have now have the following directory structure:
 │   │   ├── genomes.db
 ```
   
-## Search for the MexAB-OprM gene cluster
+## Search for the MexAB-OprM gene cluster and group
 
 The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
@@ -80,9 +80,9 @@ The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
 <br/><br/>
 
-It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. All genomes also carry an average of ten similar efflux pumps that we must differentiate from.
+It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. Since four of our 15 genomes are *Pseudomonas aeruginosa*, we expect to find one group containing all four MexAB-OprM gene clusters. Importantly, other groups containing similar but unrelated gene clusters will also be found.
 
-Our search will use **mexB** as the query gene and find all genes that have at minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of the seed gene will be extracted and used for grouping. 
+Our search will use **mexB** as the query gene and find all matching genes with a minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of each seed gene will be extracted and used for grouping. 
 
 **Run the following code to search**
 
@@ -118,9 +118,11 @@ You should now have the following directory structure:
 │   │   │   ├── representative_group_member_summary.csv
 ```
 
-A lot of information that can be accessed programmatically is found in all these files. However, we can use GeneGrouper's visualizations to first get an understanding of groups and how they were distributed.
+Each of these `.csv` files contains important grouping information that can be explored further.
 
-## Visualize MexAb-OprM groups
+However, we can use GeneGrouper's many visualizations to first get an overview of groups, what gene clusters they contain, and in which taxa they are found.
+
+## Visualize grouping results
 
 **Run the following code**
 
@@ -131,15 +133,15 @@ visualize \
 --visual_type main
 ```
 
-This command produces the three visualizations, all stored in the `visualizations` folder. I have annotated them for clarity.
+This command produces three visualizations, all stored in the `visualizations` folder. I have annotated them for clarity.
 
 ---
 
 **1. group_summary_1.png**
 
-This visual shows the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
+* This visual shows the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
 
-We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clusters, all that are 0 dissimilar to each other. In other words, every gene cluster in this group has identical gene content.
+* We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clusters, all that are 0 dissimilar to each other. In other words, every gene cluster in this group has identical gene content.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
@@ -148,9 +150,9 @@ We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clust
 
 **taxa_searched.png**
 
-This graph displays the number of genomes that were searched in each taxa and how many of them had at least one gene cluster in any group.
+* This graph displays the number of genomes that were searched in each taxa and how many of them had at least one gene cluster in any group.
 
-In our search, all genomes had at least one gene cluster in a group. This is expected as efflux pumps similar to MexAB-OprM are found in all Gram-negative bacteria.
+* In our search, all genomes had at least one gene cluster in a group. This is expected as efflux pumps similar to MexAB-OprM are found in all Gram-negative bacteria.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched_1.png" alt="group_summary_1" width=900>
 
@@ -160,9 +162,9 @@ In our search, all genomes had at least one gene cluster in a group. This is exp
 
 **groups_by_taxa_1.png**
 
-This heatmap shows the percentage of genomes in each taxa that had a gene cluster in a group. An asterisks indicates if a genome had more than one gene cluster in a group. This does not affect the percentage displayed.
+* This heatmap shows the percentage of genomes in each taxa that had a gene cluster in a group. An asterisks indicates if a genome had more than one gene cluster in a group. This does not affect the percentage displayed.
 
-We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1, which contains all MexAB-OprM, are found exclusively in *Pseudomonas* genomes, as we expected.
+* We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1, which contains all MexAB-OprM, are found exclusively in *Pseudomonas* genomes, as we expected.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/groups_by_taxa_1.png" alt="group_summary_1" width=1000>
 
