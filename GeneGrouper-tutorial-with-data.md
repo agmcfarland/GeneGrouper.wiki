@@ -1,4 +1,4 @@
-In this section we use GeneGrouper to search for two different genes and the gene clusters they represent.
+In this section we use GeneGrouper to search for the MexAB-OprM gene cluster in 15 genomes drawn from six taxa.
 
 If you need help installing GeneGrouper or its dependencies, please see the [installation help page](https://github.com/agmcfarland/GeneGrouper/wiki/Installation-and-dependencies)
 
@@ -50,7 +50,7 @@ There will be 15 genomes total composed of four *Salmonella enterica*, three *Kl
 All done! Now we can build a database of the genomes using GeneGrouper
 
 
-# Build the GeneGrouper database
+## Build the GeneGrouper database
 
 ```
 GeneGrouper \
@@ -69,17 +69,22 @@ You should have now have the following directory structure:
 │   │   ├── blast_database
 │   │   ├── genomes.db
 ```
-# Search for the MexAB-OprM gene cluster
 
-**We will search for the MexAB-OprM gene cluster in all of our genomes**
+<br />
+
+## Search for the MexAB-OprM gene cluster
 
 The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/mexb_search_overview.png" alt="group_summary_1" width=250>
 
+<br />
+
 It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. All genomes also carry an average of ten similar efflux pumps that we must differentiate from.
 
 Our search will use **mexB** as the query gene and find all genes that have at minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of the seed gene will be extracted and used for grouping. 
+
+**Run the following code to search**
 
 ```
 GeneGrouper \
@@ -102,7 +107,7 @@ You should now have the following directory structure:
 │   │   ├── assemblies
 │   │   ├── blast_database
 │   │   ├── genomes.db
-│   │   ├── pdua
+│   │   ├── mexb
 │   │   │   ├── internal_data
 │   │   │   ├── visualizations
 │   │   │   ├── group_region_seqs.faa
@@ -113,7 +118,11 @@ You should now have the following directory structure:
 │   │   │   ├── representative_group_member_summary.csv
 ```
 
-We will now visualize the groups that have been built.
+A lot of information that can be accessed programmatically is found in all these files. However, we can use GeneGrouper's visualizations to first get an understanding of groups and how they were distributed.
+
+## Visualize MexAb-OprM groups
+
+**Run the following code**
 
 ```
 GeneGrouper \
@@ -121,11 +130,12 @@ GeneGrouper \
 visualize \
 --visual_type main
 ```
-This command produces three different visualizations.
+
+This command produces the three visualizations, all stored in the `visualizations` folder. I have annotated them for clarity.
 
 ---
 
-**group_summary_1.png**
+**1. group_summary_1.png**
 
 This visual shows the number of unique groups found, how many gene clusters are in a group, and how similar gene clusters in a group are to each other.
 
@@ -133,6 +143,7 @@ We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clust
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
+<br />
 ---
 
 **taxa_searched.png**
@@ -143,6 +154,8 @@ In our search, all genomes had at least one gene cluster in a group. This is exp
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched_1.png" alt="group_summary_1" width=900>
 
+<br />
+
 ---
 
 **groups_by_taxa_1.png**
@@ -152,6 +165,8 @@ This heatmap shows the percentage of genomes in each taxa that had a gene cluste
 We can see that some groups are associated with specific taxa and others are found in multiple taxa. Group 1, which contains all MexAB-OprM, are found exclusively in *Pseudomonas* genomes, as we expected.
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/groups_by_taxa_1.png" alt="group_summary_1" width=1000>
+
+<br />
 
 ---
 
