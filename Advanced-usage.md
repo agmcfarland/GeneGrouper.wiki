@@ -34,12 +34,20 @@ find_regions \
 -f /path/to/query_gene.fasta --min_group_size 3
 ```
 
+* Force GeneGrouper to re-write the `gene_search` folder if it already exists.
+
+```
+GeneGrouper -d /path/to/main_directory -n gene_search \
+find_regions \
+-f /path/to/query_gene.fasta --force
+```
+
 * Do all the above in one search
 
 ```
 GeneGrouper -d /path/to/main_directory -n gene_search \
 find_regions \
--f /path/to/query_gene.fasta -us 2000 -ds 18000 -i 70 -c 90 -hk 1 -re 2 
+-f /path/to/query_gene.fasta -us 2000 -ds 18000 -i 70 -c 90 -hk 1 --min_group_size 3 --force
 ```
 
 # Examples of different group visualizations using `visualize`
