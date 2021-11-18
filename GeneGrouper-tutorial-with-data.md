@@ -131,6 +131,9 @@ GeneGrouper \
 -n ./mexb -d ./example_search \
 visualize \
 --visual_type main
+
+# view visualizations
+open ./example_search/mexb/visualizations/*
 ```
 
 This command produces three visualizations, all stored in the `visualizations` folder. I have annotated them for clarity.
@@ -185,6 +188,9 @@ GeneGrouper \
 visualize \
 --visual_type group \
  --group_label -1 
+
+# view visualizations
+open ./example_search/mexb/visualizations/*
 ```
 
 Each time a different group is inspected, two additional `.csv` files for that group are made and placed into the folder `subgroups`. The visualization is saved to the `visualizations` folder.
@@ -215,6 +221,9 @@ visualize \
 --image_format svg \
 --tip_label_type group \
 --tip_label_size 4
+
+# view visualizations
+open ./example_search/mexb/visualizations/*
 ```
 
 This produces the following visualization
@@ -229,6 +238,56 @@ This produces the following visualization
 
 ---
 
+# Putting it all together
+
+```
+# Create the database (only needs to be one once per set of genomes)
+GeneGrouper \
+-g genomes -d example_search \
+build_database
+
+# Search for MexAB-OprM gene cluster
+GeneGrouper \
+-n mexb -d example_search -g genomes \
+find_regions \
+-f query_genes/mexb.txt \
+-us 5000 \
+-ds 5000 \
+-i 20 \
+-c 80
+
+# Visualize main grouping results
+GeneGrouper \
+-n ./mexb -d ./example_search \
+visualize \
+--visual_type main
+
+# Inspect the subgroups within group -1 
+GeneGrouper \
+-n ./mexb -d ./example_search \
+visualize \
+--visual_type group \
+ --group_label -1 
+
+# Make a phylogenetic tree of each group representative's seed gene
+GeneGrouper \
+-n mexb -d example_search \
+visualize \
+--visual_type tree \
+--image_format svg \
+--tip_label_type group \
+--tip_label_size 4
+
+# view visualizations
+open ./example_search/mexb/visualizations/*
+
+# view output data
+open ./example_search/mexb/
+
+# view subgroup data
+open ./example_search/mexb/subgroups
+
+```
 
 # What next?
 
