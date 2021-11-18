@@ -291,7 +291,11 @@ open ./example_search/mexb/subgroups
 
 # What next?
 
-GeneGrouper produces a lot of data for each search. You can try to further inspect additional groups by changing the `--group_label` parameter. You can also re-run the search but specify a `--min_group_size`. For example, a `--min_group_size 2` will make groups with at least two gene clusters.
+GeneGrouper produces a lot of data for each search. You can try to further inspect additional groups by changing the `--group_label` parameter. 
+
+You can also re-run the search but specify a `--min_group_size`. For example, a `--min_group_size 2` will make groups with at least two gene clusters.
+
+[See advanced usage for more ideas.](https://github.com/agmcfarland/GeneGrouper/wiki/Advanced-usage)
 
 You can also inspect the `.csv` files for a run to see how you could further parse the data for your own work! [See an explanation of output files](https://github.com/agmcfarland/GeneGrouper/wiki/Output-file-descriptions)
 
