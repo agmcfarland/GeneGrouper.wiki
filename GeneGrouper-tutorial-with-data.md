@@ -75,6 +75,8 @@ You should have now have the following directory structure:
 
 The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
+<img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/pdu_gene_cluster.png" alt="group_summary_1" width=1000>
+
 It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. All genomes also carry an average of ten similar efflux pumps that we must differentiate from.
 
 Our search will use **mexB** as the query gene and find all genes that have at minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of the seed gene will be extracted and used for grouping. 
