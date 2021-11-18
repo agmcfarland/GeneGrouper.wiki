@@ -80,7 +80,7 @@ The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
 <br/><br/>
 
-It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. Since four of our 15 genomes are *Pseudomonas aeruginosa*, we expect to find one group containing all four MexAB-OprM gene clusters. Importantly, other groups containing similar but unrelated gene clusters will also be found.
+It is expected that only *Pseudomonas aeruginosa* genomes carry the MexAB-OprM gene cluster in one copy. Since four of our 15 genomes are *Pseudomonas aeruginosa*, we expect to find one group containing all four MexAB-OprM gene clusters. Importantly, other groups containing similar but unrelated gene clusters will also be found.
 
 Our search will use **mexB** as the query gene and find all matching genes with a minimum 20% identity and 80% coverage. Genes that meet this criteria are called *seed genes*. All genes 5,000 basepairs upstream and downstream of each seed gene will be extracted and used for grouping. 
 
