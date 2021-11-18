@@ -38,8 +38,6 @@ Afterwards, make sure that the following directory structure is present:
 │   ├── query_genes
 ```
 
-<br/><br/>
-
 **After the data has been downloaded using either method, `gunzip` all genomes in ./genomes folder**
 
 ```
@@ -49,7 +47,6 @@ gunzip ./genomes/*.gz
 There will be 15 genomes total composed of four *Salmonella enterica*, three *Klebsiella pneumoniae*, four *Citrobacter* spp., and four *Pseudomonas aeruginosa* genomes.
 
 All done! Now we can build a database of the genomes using GeneGrouper
-
 
 ## Build the GeneGrouper database
 
@@ -73,16 +70,15 @@ You should have now have the following directory structure:
 │   │   ├── genomes.db
 ```
   
-
-  
-
 ## Search for the MexAB-OprM gene cluster
 
 The MexAB-OprM gene cluster codes for the MexAB-OprM efflux pump.
 
+<br/><br/>
+
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/mexb_search_overview.png" alt="group_summary_1" width=250>
 
-<br />
+<br/><br/>
 
 It is expected that only *Pseudomonas aeruginosa* genomes carry MexAB-OprM. All genomes also carry an average of ten similar efflux pumps that we must differentiate from.
 
@@ -147,7 +143,7 @@ We can see that MexAB-OprM is found in group 1 (g1). Group 1 has four gene clust
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/group_summary_1.png" alt="group_summary_1" width=1000>
 
-<br />
+<br/><br/>
 ---
 
 **taxa_searched.png**
@@ -158,7 +154,7 @@ In our search, all genomes had at least one gene cluster in a group. This is exp
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/taxa_searched_1.png" alt="group_summary_1" width=900>
 
-<br />
+<br/><br/>
 
 ---
 
@@ -170,7 +166,7 @@ We can see that some groups are associated with specific taxa and others are fou
 
 <img src="https://github.com/agmcfarland/GeneGrouper/blob/main/docs/groups_by_taxa_1.png" alt="group_summary_1" width=1000>
 
-<br />
+<br/><br/>
 
 ---
 
