@@ -4,11 +4,11 @@ GeneGrouper is a command-line tool that places gene clusters into groups accordi
 
 # Features
 
-* **Fast** -- scales to thousands of genomes and searches are completed in minutes
+* **Fast** -- scales to thousands of genomes and searches are completed in minutes.
 
 * **Simple inputs** -- just one gene sequence from your gene cluster, upstream and downstream basepair distances from your gene sequence that cover the gene cluster, and a list of genomes in genbank format from RefSeq.
 
-* **Multiple visualizations** of gene cluster groups
+* **Multiple visualizations** of gene cluster groups.
 
-* **Data tables** for further downstream analysis
+* **Data tables** for further downstream analysis.
 
